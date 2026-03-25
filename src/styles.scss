@@ -1,0 +1,8 @@
+/* src/styles.scss */
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Eventuali altri stili globali possono andare qui sotto */
+html, body { height: 100%; }
+body { margin: 0; font-family: Roboto, "Helvetica Neue", sans-serif; } // Puoi personalizzare il font qui se vuoi

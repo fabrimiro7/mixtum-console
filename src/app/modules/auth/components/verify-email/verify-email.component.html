@@ -1,0 +1,43 @@
+<div class="flex min-h-full flex-col justify-center py-12 sm:px-6 lg:px-8">
+  <div class="sm:mx-auto sm:w-full sm:max-w-md">
+    <img class="mx-auto h-10 w-auto" src="/assets/imgs/logo.png" alt="Logo Azienda" />
+    <h2 class="mt-6 text-center text-2xl/9 font-bold tracking-tight text-gray-900">
+      Verifica email
+    </h2>
+  </div>
+
+  <div class="mt-10 sm:mx-auto sm:w-full sm:max-w-[480px]">
+    <div class="bg-white px-6 py-12 shadow-sm sm:rounded-lg sm:px-12 text-center space-y-4">
+
+      <ng-container *ngIf="isLoading">
+        <p class="text-sm text-gray-700">Verifica in corso, attendere...</p>
+      </ng-container>
+
+      <ng-container *ngIf="!isLoading && success">
+        <p class="text-sm text-gray-700">
+          La tua email è stata verificata con successo. Ora puoi accedere con le tue credenziali.
+        </p>
+        <a
+          routerLink="/login"
+          class="inline-flex justify-center rounded-md bg-indigo-600 px-3 py-1.5 text-sm font-semibold leading-6 text-white shadow-sm hover:bg-indigo-500"
+        >
+          Vai al login
+        </a>
+      </ng-container>
+
+      <ng-container *ngIf="!isLoading && !success && errorMessage">
+        <p class="text-sm text-red-700">
+          {{ errorMessage }}
+        </p>
+        <a
+          routerLink="/signup"
+          class="inline-flex justify-center rounded-md bg-indigo-600 px-3 py-1.5 text-sm font-semibold leading-6 text-white shadow-sm hover:bg-indigo-500 mt-4"
+        >
+          Torna alla registrazione
+        </a>
+      </ng-container>
+
+    </div>
+  </div>
+</div>
+

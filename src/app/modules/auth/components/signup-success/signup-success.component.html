@@ -1,0 +1,26 @@
+<div class="flex min-h-full flex-col justify-center py-12 sm:px-6 lg:px-8">
+  <div class="sm:mx-auto sm:w-full sm:max-w-md">
+    <img class="mx-auto h-10 w-auto" src="/assets/imgs/logo.png" alt="Logo Azienda" />
+    <h2 class="mt-6 text-center text-2xl/9 font-bold tracking-tight text-gray-900">
+      Registrazione completata
+    </h2>
+  </div>
+
+  <div class="mt-10 sm:mx-auto sm:w-full sm:max-w-[480px]">
+    <div class="bg-white px-6 py-12 shadow-sm sm:rounded-lg sm:px-12 text-center space-y-4">
+      <p class="text-sm text-gray-700">
+        {{ email ? ('Ti abbiamo inviato un link di verifica a ' + email + '.') : 'Ti abbiamo inviato un link di verifica alla tua casella email.' }}
+      </p>
+      <p class="text-sm text-gray-700">
+        Segui il link per confermare il tuo account. Dopo la verifica potrai accedere con le stesse credenziali.
+      </p>
+      <a
+        routerLink="/login"
+        class="inline-flex justify-center rounded-md bg-indigo-600 px-3 py-1.5 text-sm font-semibold leading-6 text-white shadow-sm hover:bg-indigo-500"
+      >
+        Vai al login
+      </a>
+    </div>
+  </div>
+</div>
+
